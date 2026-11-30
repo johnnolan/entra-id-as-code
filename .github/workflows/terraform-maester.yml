@@ -1,8 +1,9 @@
 name: Maester Daily Tests
 
 on:
-  schedule:
-    - cron: "15 6 * * *"
+  # Disabled automatic scheduled runs - use workflow_dispatch for manual execution
+  # schedule:
+  #   - cron: "15 6 * * *"
   workflow_dispatch:
 
 permissions:

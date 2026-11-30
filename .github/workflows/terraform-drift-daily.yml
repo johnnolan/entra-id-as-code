@@ -1,8 +1,9 @@
 name: Terraform Drift Detection
 
 on:
-  schedule:
-    - cron: "0 6 * * *"
+  # Disabled automatic scheduled runs - use workflow_dispatch for manual execution
+  # schedule:
+  #   - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:

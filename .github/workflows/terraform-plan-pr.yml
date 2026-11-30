@@ -2,9 +2,10 @@ name: Terraform Plan (PR)
 
 on:
   workflow_dispatch:
-  pull_request:
-    branches:
-      - main
+  # Disabled automatic PR triggers to allow manual control
+  # pull_request:
+  #   branches:
+  #     - main
 
 permissions:
   id-token: write

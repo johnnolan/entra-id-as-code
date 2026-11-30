@@ -2,9 +2,10 @@ name: Terraform Apply (Main)
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
+  # Disabled automatic pushes to allow manual control
+  # push:
+  #   branches:
+  #     - main
 
 permissions:
   id-token: write

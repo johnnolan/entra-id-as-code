@@ -20,7 +20,7 @@ jobs:
       - name: Run Maester 🔥
         id: maester
         # Set the action version to a specific version, to keep using that exact version.
-        uses: maester365/maester-action@910da5adbc61adcd6464ee69e3ab15805c1ad213 #v1.2.0
+        uses: maester365/maester-action@a9f1d64b0ca2ce2171a876ee297201adfe6fbcdc # v2.1.0
         with:
           tenant_id: ${{ secrets.ARM_TENANT_ID }}
           client_id: ${{ secrets.ARM_MAESTER_CLIENT_ID }}
